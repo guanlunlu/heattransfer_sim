@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# training data / model outputs / inference results (regenerable binaries)
+heattransfer_sim/data/
+heattransfer_sim/outputs/
+heattransfer_sim/results/
+
+# binary artifacts anywhere
+*.hdf5
+*.h5
+*.mdlus
+*.pt
+*.pth
+*.npz
+*.vtk
+*.vti
+
+# generated CAD mesh (pcb_layout.json is versioned)
+heattransfer_sim/cad/*.stl
